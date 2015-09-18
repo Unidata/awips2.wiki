@@ -4,7 +4,7 @@ A robust **Image Properties** editor is available if you select the ![](http://i
 ![](http://i.imgur.com/UtvoQ6G.png)
 
 - **Edit Resource** -  A button at the top of the dialog will open an editor for the selected color maps where you can adjust in RGB or HSB.
-- **Interpolar Image** - relevant for imagery resources like Radar and Satellite (grid are already interpolated before being converted to an image).  The image below show the Unidata 1km DHR composite as sampled in situ (left), and with interpolation enabled. 
+- **Interpolate Image** - relevant for imagery resources like Radar and Satellite (grid are already interpolated before being converted to an image).  The image below show the Unidata 1km DHR composite display as a raw raster (left), and with interpolation enabled. 
 
 ![](http://i.imgur.com/eaonCx3.png)
 
