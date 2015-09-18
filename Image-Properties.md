@@ -1,4 +1,3 @@
-## Image Properties
 
 A robust **Image Properties** editor is available as the ![](http://i.imgur.com/6b5g7x3.png) icon in the D2D toolbar, and also in the  on-right-click-hold menu as **Imaging**.  Available in this dialog are controls for **Brightness**, **Contrast**, and **Alpha** (transparency), and controls to change or edit the colormap and interpolation properties.
 
