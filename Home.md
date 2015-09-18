@@ -1,1 +1,3 @@
-Welcome to the awips2 wiki!
+
+* [[Image Properties]]
+* [[Add a New Grid to EDEX]]
