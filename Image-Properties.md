@@ -1,5 +1,5 @@
 
-A robust **Image Properties** editor is available as the ![](http://i.imgur.com/6b5g7x3.png) icon in the D2D toolbar, and also in the  on-right-click-hold menu as **Imaging**.  Available in this dialog are controls for **Brightness**, **Contrast**, and **Alpha** (transparency), and controls to change or edit the colormap and interpolation properties.
+A robust **Image Properties** editor is available if you select the ![](http://i.imgur.com/6b5g7x3.png) icon in the D2D toolbar (as of CAVE build 14.4.1-6n3), and this dialog is also available in the on-right-click-hold menu as **Imaging**.  Here you have controls for **Brightness**, **Contrast**, and **Alpha** (transparency), and controls to change or edit the colormap and interpolation properties.
 
 ![](http://i.imgur.com/UtvoQ6G.png)
 
@@ -16,9 +16,7 @@ The default behavior for loading a grid is the wire frame contour.  Some of the 
 
 At bottom-right is the **Resource Stack**. Holding the right mouse button (again, **Holding**, not clicking) will load a menu for the selected resource.  
 
-
 ![](http://i.imgur.com/VYKn0Ir.png)
-
 
 For a wire frame resource you have the option to **Load as Image**.
 
