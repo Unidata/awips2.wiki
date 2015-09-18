@@ -4,21 +4,21 @@ A robust **Image Properties** editor is available if you select the ![](http://i
 ![](http://i.imgur.com/UtvoQ6G.png)
 
 - **Edit Resource (Edit GFS-40km ...)** -  A button at the top of the dialog will open an editor for the selected color maps where you can adjust in RGB or HSB.
-- **Interpolate Image** - relevant for imagery resources like Radar and Satellite (grid are already interpolated before being converted to an image).  The image below show the Unidata 1km DHR composite display as a raw raster (left), and with interpolation enabled. 
+- **Interpolate Image** - relevant for image resources like Radar and Satellite (grids are already interpolated before being converted to an image).  The image below shows the Unidata 1km DHR composite display as a raw raster (left), and with interpolation enabled. 
 
 ![](http://i.imgur.com/eaonCx3.png)
 
 ## Load Grid Contours as an Image
 
-The default behavior for loading a grid is the wire frame contour.  Some of the bundles in the **Models** menu include grid parameters which are loaded as images, from definitions in the *volumebrowser* localization directory XML files.
+The default behavior for loading a grid is a wire frame contour.  Some of the bundles in the **Models** menu include grid parameters which are loaded as images, from definitions in the *volumebrowser* localization directory XML files.
 
 ![](http://i.imgur.com/jGc6HDc.png)
 
-At bottom-right is the **Resource Stack**. Holding the right mouse button (again, **Holding**, not clicking) will load a menu for the selected resource.  
+At bottom-right in the **Resource Stack** you can hold the right mouse button (again, **hold**, not click) to load a menu of option.  Different options appear depending on the resource type selected.  
 
 ![](http://i.imgur.com/VYKn0Ir.png)
 
-For a wire frame resource you have the option to **Load as Image**.
+For a wire frame grid resource you have the option to **Load as Image**.
 
 You will see the image resource loaded at the **bottom** off the stack, acting as a background image in the display to not obscure other resources. 
 
