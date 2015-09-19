@@ -14,7 +14,7 @@ The default behavior for loading a grid is a wire frame contour.  Some of the bu
 
 ![](http://i.imgur.com/jGc6HDc.png)
 
-At bottom-right in the **Resource Stack** you can hold the right mouse button (again, **hold**, not click) to load a menu of option.  Different options appear depending on the resource type selected.  
+At bottom-right in the **Resource Stack** you can hold the right mouse button (again, **hold**, not click) to load a menu of options.  Different options appear depending on the resource type selected.  
 
 ![](http://i.imgur.com/VYKn0Ir.png)
 
